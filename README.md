@@ -80,11 +80,11 @@ BiocManager::install(c(
 ))
 
 
-Usage
+# Usage
 All scripts accept command-line arguments. Run any script with --help to inspect available options.
 
-#Step 1a: Differential Splicing Filtering
-# Option A: From rMATS output (SE, MXE, A3SS, A5SS)
+## Step 1a: Differential Splicing Filtering
+### Option A: From rMATS output (SE, MXE, A3SS, A5SS)
 
 Rscript scripts/01_AS_Filter_for_rMATS.R \
   --input_dir path/to/rmats_output \
@@ -94,7 +94,7 @@ Rscript scripts/01_AS_Filter_for_rMATS.R \
   --dlogit 0.80 \
   --min_reads 20
 
-# Option B: From custom 6-type AS tables (SES, MXE, A3SS, A5SS, AFE, ALE)
+### Option B: From custom 6-type AS tables (SES, MXE, A3SS, A5SS, AFE, ALE)
 
 Rscript scripts/01_AS_Filter_custom.R \
   --input path/to/AS_noFilter.csv \
@@ -107,7 +107,7 @@ Rscript scripts/01_AS_Filter_custom.R \
 
 Primary Output: results/01_filtered_AS/ASall_filtered.csv and event-type summary plots (AS_types_summary.pdf).
 
-#Step 1b: Transcript Matching & In Silico Translation
+## Step 1b: Transcript Matching & In Silico Translation
 Reconstructs full-length amino acid sequences for exclusion (prot_ext) and inclusion (prot_int) isoforms:
 
 Rscript scripts/02_AS_in_silico_translation.R \
@@ -120,7 +120,7 @@ Rscript scripts/02_AS_in_silico_translation.R \
 
 Primary Output: results/02_AA_sequences/ASall_AAseq.csv (and individual <EVENT>_AAseq.csv tables).
 
-#Step 2: Protein-Coding Pair Selection & FASTA Export
+## Step 2: Protein-Coding Pair Selection & FASTA Export
 Filters for valid protein-coding isoform pairs (N-terminal Methionine, length ratio between 0.5 and 2.0 to exclude NMD/truncated candidates, and non-identical amino acid sequences) and exports a multi-FASTA file:
 
 Rscript scripts/03_AS_AA_select.R \
@@ -139,22 +139,22 @@ results/03_selected_pairs/AS_AA_select.csv — Complete metadata and sequence ta
 results/03_selected_pairs/category_summary.csv — Breakdown of coding vs. non-coding/truncated splicing events.
 
 
-#Step 3: Downstream Functional & Structural Profiling
+## Step 3: Downstream Functional & Structural Profiling
 Submit results/03_selected_pairs/selected_isoforms.fasta directly to the following tools to evaluate isoform-specific functional divergence:Subcellular Localization: DeepLoc — Compare localization probability shifts between ext and int isoforms.Protein Domains & Motifs: InterProScan — Identify gained/lost functional domains, intrinsically disordered regions, and post-translational modification sites.3D Structure Comparison: AlphaFold Protein Structure Database / AlphaFold Server (AF3).
 
-##Future Roadmap
+# Future Roadmap
 (Test run)
 Note that these scripts were modified from original R scripts for a general use. Example data should be included and tested.
 
 (v2.0)
 Planned developments for upcoming releases include:End-to-End Batch Automation: Wrapping CLI executions of DeepLoc, InterProScan, AlphaFold3, and US-align into an automated workflow. Machine Learning Prioritization: Integrating experimentally validated functional isoform scores and structural divergence metrics ($\Delta\text{PAE}$, $\Delta\text{pLDDT}$, TM-score) into a unified composite ranking model.
 
-#Citation (to be updated)
+# Citation (to be updated)
 If you use this pipeline in your research, please cite:
 
 . (). . <Journal / BioRxiv>. DOI: <pending>
 
-##License
+# License
 This project is licensed under the MIT License - see the LICENSE file for details.
 
 
