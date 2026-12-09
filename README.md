@@ -47,9 +47,9 @@ IsoFoldeR/
 │   └── 03_AS_AA_select.R               # Step 2: Filter coding pairs & export paired FASTA
 ├── example_data to be included          # Minimal test datasets for quick verification
 └── docs/                               # Workflow diagrams and supplementary documentation
+```
 
-
-Installation & Dependencies
+# Installation & Dependencies
 R Environment (R >= 4.3.1)
 Install the required CRAN and Bioconductor packages in R:
 
