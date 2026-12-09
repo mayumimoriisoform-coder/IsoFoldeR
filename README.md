@@ -1,7 +1,7 @@
 # IsoFoldeR: Functional Prioritization of Alternative Splicing Isoforms
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![R](https://img.shields.io/badge/R-%3E%3D%204.2.0-276DC3.svg)](https://www.r-project.org/)
+[![R](https://img.shields.io/badge/R-%3E%3D%204.3.1-276DC3.svg)](https://www.r-project.org/)
 
 An R-based bioinformatics pipeline to filter statistically and biologically significant alternative splicing (AS) events, reconstruct full-length coding sequences (CDS) via transcript matching and *in silico* translation, and export paired protein-coding isoform FASTA sequences for downstream subcellular localization, domain architecture, and 3D structural profiling.
 
