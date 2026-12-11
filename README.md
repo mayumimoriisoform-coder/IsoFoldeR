@@ -45,8 +45,7 @@ IsoFoldeR/
 │   ├── 01_AS_Filter_custom.R           # Step 1a (Alt): Filter custom 6-type AS tables with limma & liftOver
 │   ├── 02_AS_in_silico_translation.R   # Step 1b: Transcript matching & in silico CDS translation
 │   └── 03_AS_AA_select.R               # Step 2: Filter coding pairs & export paired FASTA
-├── example_data                        # Minimal test datasets for quick verification
-└── docs/                               # Workflow diagrams and supplementary documentation
+└── example_data                        # Minimal test datasets for quick verification
 ```
 
 # Installation & Dependencies
