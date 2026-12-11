@@ -151,6 +151,8 @@ Planned developments for upcoming releases include:End-to-End Batch Automation: 
 # Citation (to be updated)
 If you use this pipeline in your research, please cite:
 
+Zenodo DOI: 10.5281/zenodo.25082845
+
 . (). . <Journal / BioRxiv>. DOI: <pending>
 
 # License
