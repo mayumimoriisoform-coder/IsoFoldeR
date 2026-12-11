@@ -54,7 +54,7 @@ R Environment (R >= 4.3.1)
 Install the required CRAN and Bioconductor packages in R:
 
 # CRAN packages
-install.packages(c("optparse", "dplyr", "ggplot2", "ggrepel"))
+install.packages(c("getopt", "optparse", "dplyr", "ggplot2", "ggrepel"))
 
 # Bioconductor core packages
 if (!requireNamespace("BiocManager", quietly = TRUE))
